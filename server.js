@@ -1,5 +1,4 @@
-// Deliberately small and poorly structured LOCAL-ONLY teaching server.
-// Do not deploy this. It uses synthetic data and intentionally weak controls.
+
 const express=require('express'); const cors=require('cors'); const multer=require('multer'); const path=require('path');
 const app=express(); const PORT=3000; const users=[]; const playlists=[]; const reviews=[];
 app.use(cors()); app.use(express.json()); app.use(express.urlencoded({extended:true})); app.use(express.static(__dirname));
